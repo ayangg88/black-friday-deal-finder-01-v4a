@@ -1,0 +1,72 @@
+/* PriceLedger Ultra: a dense ledger. Small type, tight rows, one deal per line,
+   so a shopper sees twenty deals before scrolling. Green means a real low. */
+body{margin:0 auto;max-width:1240px;padding:0 14px 40px;font:13px/1.45 system-ui,sans-serif;color:#171a1e;background:#fbfaf6}
+a{color:#0b5d3b}
+header{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;padding:10px 0 8px;border-bottom:3px solid #171a1e}
+.brand{font-weight:800;font-size:19px;letter-spacing:.04em;color:#171a1e;text-decoration:none}
+.brand span{color:#0b6b3a}
+.tag{color:#5a6068;font-size:12px}
+nav{margin-left:auto;display:flex;gap:14px;font-size:12.5px}
+nav a{color:#171a1e;text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover{border-color:#0b6b3a}
+.stats{margin:8px 0;font-size:12.5px;color:#33383e}
+.stats b{color:#171a1e}.stats .g{color:#0b6b3a}
+.bar{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 8px}
+.bar input[type=search]{flex:1;min-width:200px;padding:7px 9px;border:1px solid #9aa0a6;border-radius:4px;font:inherit;background:#fff}
+.bar select{padding:7px 6px;border:1px solid #9aa0a6;border-radius:4px;font:inherit;background:#fff}
+.count{align-self:center;color:#5a6068;font-size:12px;white-space:nowrap}
+.sds{display:flex;gap:8px;margin:0 0 8px}
+.sdh{align-self:center;font-size:11px;letter-spacing:.06em;color:#5a6068;white-space:nowrap}
+.sd{flex:1;min-width:0;padding:6px 9px;border:1px solid #c9cdd2;border-left:4px solid #0b6b3a;border-radius:4px;background:#fff;text-decoration:none;color:#171a1e}
+.sd b{display:block;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sd span{font-size:12px;color:#33383e}
+.sd.more{border-left-color:#171a1e}
+table{width:100%;border-collapse:collapse;background:#fff}
+table.board{table-layout:fixed}
+.board th:nth-child(1){width:80px}.board th:nth-child(3){width:82px}.board th:nth-child(4){width:66px}.board th:nth-child(5){width:70px}.board th:nth-child(6){width:50px}.board th:nth-child(7){width:74px}.board th:nth-child(8){width:60px}
+th,td{padding:4px 8px;text-align:left;border-bottom:1px solid #e6e2d8;font-size:12.5px;vertical-align:middle}
+thead th{position:sticky;top:0;background:#171a1e;color:#fbfaf6;font-size:11px;letter-spacing:.05em;text-transform:uppercase}
+tbody tr:hover{background:#f2f7f3}
+td.t{max-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+td.tw{white-space:normal}
+td.tw a{color:#171a1e;font-weight:600;text-decoration:none}
+.colnote{margin:0 0 4px;color:#5a6068;font-size:12px}
+.legend{font-size:12.5px;color:#33383e;max-width:900px;line-height:1.9}
+td.t a{color:#171a1e;font-weight:600;text-decoration:none}
+td.t a:hover{text-decoration:underline}
+.m{color:#5a6068;font-size:11.5px;font-weight:400}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.b{font-weight:700}
+.v{display:inline-block;padding:1px 6px;border-radius:3px;font-size:10.5px;font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.v0{background:#0b6b3a;color:#fff}.v1{background:#d9efe2;color:#0b5d3b;border:1px solid #0b6b3a}
+.v2{background:#eef0f2;color:#33383e;border:1px solid #c9cdd2}.v3{background:#fdf0d5;color:#8a5a00;border:1px solid #d9a441}
+.v4{background:#b42318;color:#fff}
+.shop{white-space:nowrap;font-weight:600;text-decoration:none}
+.foot{color:#5a6068;font-size:12px;margin:10px 0 0}
+.loading{color:#5a6068}
+h1{font-size:24px;margin:12px 0 4px}
+h2{font-size:16px;margin:18px 0 6px}
+.sub{color:#33383e;max-width:760px}
+.back{margin:10px 0 0}
+.detail{display:flex;gap:16px;flex-wrap:wrap;margin:10px 0}
+.price{flex:1;min-width:280px;padding:14px;border:1px solid #c9cdd2;border-radius:6px;background:#fff}
+.price .big{font-size:34px;font-weight:800}
+.buy{display:inline-block;margin-top:10px;padding:9px 16px;background:#0b6b3a;color:#fff;border-radius:4px;font-weight:700;text-decoration:none}
+.why{flex:1;min-width:280px;padding:14px;border:1px solid #c9cdd2;border-left:4px solid #0b6b3a;border-radius:6px;background:#fff}
+.why p{margin:8px 0}
+.none{color:#5a6068;text-align:center;padding:18px}
+@media (max-width:760px){
+  body{padding:0 8px 32px}
+  nav{display:none}
+  .tag{display:none}
+  .sds{flex-direction:column}
+  .sdh{display:none}
+  th:nth-child(3),td:nth-child(3),th:nth-child(5),td:nth-child(5),th:nth-child(7),td:nth-child(7){display:none}
+  thead th{font-size:10px}
+  .v{padding:1px 4px;font-size:10px}
+  td.t{max-width:none;overflow:visible;text-overflow:clip;white-space:normal}
+  td.t{white-space:normal}
+  .m{display:block}
+  h1{font-size:20px}
+  .price .big{font-size:28px}
+}
